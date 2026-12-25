@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const KEY = "AIzaSyCOv921Q-8fyRpByvMI2_SG0-e72r5yyzo";
+const KEY = import.meta.env.VITE_YOUTUBE_API_KEY;
 
 export default axios.create({
   baseURL: "https://www.googleapis.com/youtube/v3",

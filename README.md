@@ -17,3 +17,8 @@ Builds the app for production to the `build` folder.
 ### `npm run preview`
 
 Serves the production build locally.
+
+## API keys
+
+The image and video search apps need Unsplash and YouTube API keys. Copy
+`.env.example` to `.env.local` and add your own keys. Never commit `.env.local`.
